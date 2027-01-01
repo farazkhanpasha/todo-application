@@ -172,3 +172,68 @@ time {
   text-align: center;
   color: #6b7280;
 }
+
+/* Tablet layout */
+@media (max-width: 900px) {
+  .task-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .field-wide {
+    grid-column: 1 / -1;
+  }
+
+  .task {
+    grid-template-columns: auto 1fr auto;
+  }
+
+  .task time {
+    grid-column: 2;
+  }
+}
+
+/* Mobile layout */
+@media (max-width: 640px) {
+  .container {
+    width: 94%;
+    padding: 20px 0;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .card {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .task-form .btn-primary {
+    width: 100%;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .filters .btn {
+    flex: 1;
+  }
+
+  .task {
+    grid-template-columns: auto 1fr auto;
+    gap: 10px;
+  }
+
+  .task time {
+    grid-column: 2;
+  }
+
+  .task .btn-small {
+    padding: 7px 9px;
+  }
+}
