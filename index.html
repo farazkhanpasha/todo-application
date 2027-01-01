@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize your day, one task at a time.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add a New Task</h2>
+      <form>
+        <div>
+          <label for="task-title">Task Title</label>
+          <input id="task-title" name="task-title" type="text" placeholder="Enter task title">
+        </div>
+
+        <div>
+          <label for="due-date">Due Date</label>
+          <input id="due-date" name="due-date" type="date">
+        </div>
+
+        <div>
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit">Add Task</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="task-list-heading">
+      <h2 id="task-list-heading">Task List</h2>
+
+      <div>
+        <button type="button">All</button>
+        <button type="button">Active</button>
+        <button type="button">Completed</button>
+      </div>
+
+      <ul>
+        <li>
+          <input type="checkbox" id="task-1">
+          <label for="task-1">Complete DigiSkills Todo exercise</label>
+          <span>High</span>
+          <time datetime="2027-01-02">02 Jan 2027</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" id="task-2" checked>
+          <label for="task-2">Prepare offline MERN starter</label>
+          <span>Medium</span>
+          <time datetime="2027-01-01">01 Jan 2027</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" id="task-3">
+          <label for="task-3">Practice React components</label>
+          <span>Medium</span>
+          <time datetime="2027-01-03">03 Jan 2027</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" id="task-4">
+          <label for="task-4">Revise Express API routes</label>
+          <span>Low</span>
+          <time datetime="2027-01-04">04 Jan 2027</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+        <li>
+          <input type="checkbox" id="task-5" checked>
+          <label for="task-5">Install VS Code extensions</label>
+          <span>Low</span>
+          <time datetime="2027-01-01">01 Jan 2027</time>
+          <button type="button">Edit</button>
+          <button type="button">Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Daily Tasks - DigiSkills MERN Hands-on Exercise No. 1</p>
+  </footer>
+</body>
+</html>
